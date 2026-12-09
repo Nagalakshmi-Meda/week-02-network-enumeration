@@ -1,0 +1,19 @@
+Week 2 – Network Scanning Evidence
+
+Target: 127.0.0.1
+Port: 8000
+Tool: Python HTTP Server and Windows PowerShell
+
+Test 1 – Server Running:
+- HTTP response: 200 OK
+- Listening address: 127.0.0.1
+- Listening port: 8000
+- Status: Successful
+
+Test 2 – Server Stopped:
+- Connection result: Failed to connect
+- Port: 8000
+- Status: Expected result when the server is stopped
+
+Conclusion:
+The local server responded successfully when running. After stopping the server, the connection failed. All tests were performed on localhost (127.0.0.1).

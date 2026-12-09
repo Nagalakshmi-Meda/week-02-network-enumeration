@@ -1,0 +1,32 @@
+# Network Enumeration Report
+
+## 1. Objective
+To identify and observe a local network service and understand its port status.
+
+## 2. Scope
+All testing was performed on my own computer using the loopback address 127.0.0.1.
+
+## 3. Tools Used
+- Python HTTP Server
+- Windows Command Prompt
+- Windows PowerShell
+- curl command
+
+## 4. Service Information
+- IP Address: 127.0.0.1
+- Port: 8000
+- Service: Python HTTP Server
+
+## 5. Observations
+
+### Test 1: Server Running
+The server returned an HTTP 200 OK response. PowerShell also showed port 8000 in the Listen state.
+
+### Test 2: Server Stopped
+After stopping the server, the curl command returned a connection error.
+
+## 6. Conclusion
+I successfully tested a local HTTP service, checked its listening port, and compared the results when the service was running and stopped.
+
+## 7. Limitations
+Testing was limited to localhost. No external systems or devices were scanned.

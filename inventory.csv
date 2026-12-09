@@ -1,0 +1,2 @@
+asset,address,port,purpose,observation
+LAB-01,127.0.0.1,8000,local training catalogue,HTTP 200 response; port 8000 listening on 127.0.0.1
